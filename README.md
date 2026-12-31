@@ -20,6 +20,8 @@ Beim ersten Start führt die App durch die Einrichtung.
 
 Die App sucht beim Start selbst nach neuen Versionen und zeigt oben einen Hinweis an. Ein Klick auf „Ansehen und installieren“ und dann auf „Jetzt installieren“ genügt. Die App schließt sich dabei und startet von selbst wieder. Das Archiv bleibt erhalten.
 
+Was die Versionen bringen, steht in der App unter „Einstellungen“ bei „Über die App“, bei den [Versionen](https://github.com/mayer-maximilian/dresden-archiv-download/releases) und für die Zeit bis Version 1.0.111 [hier](FRUEHER.md).
+
 Laufen gerade Aufgaben, müssen sie vorher unter „Aufgaben“ angehalten werden.
 
 ## Wo die Daten liegen
